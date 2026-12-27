@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>装修预算估算师｜装修前先问清3件事，再拆3块算总价</title>
+<meta name="description" content="WorkBuddy 免费公开专家「装修预算估算师」：三轮问清面积、户型、层高、毛坯/旧改和地面材料，按主材、定制、人工+辅料三块拆解，生成可逐项核对的装修预算表。">
+<meta name="keywords" content="装修预算,装修预算表,装修报价,装修预算估算师,WorkBuddy,主材,定制,人工辅料">
+<meta property="og:title" content="装修预算估算师｜别再拍脑袋算装修预算">
+<meta property="og:description" content="先问清需求，再按主材、定制、人工+辅料三块拆解，生成可逐项核对的预算表。WorkBuddy 免费公开专家。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://xiefei1983.github.io/">
+<style>
+:root{--green:#00b386;--dark:#0e3b32;--ink:#132722;--muted:#5e6e69;--orange:#f26b3a;--cream:#f5f1e7;--line:#e7e2d6;--white:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:"Noto Sans SC","Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:20;background:rgba(245,241,231,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(231,226,214,.8)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.02em;text-decoration:none;font-size:17px}
+.brand-mark{width:32px;height:32px;border-radius:10px;background:var(--green);display:grid;place-items:center;color:#fff;font-size:17px}
+.nav-links{display:flex;gap:22px;font-size:14px;color:var(--muted);flex-wrap:wrap}
+.nav-links a{text-decoration:none}
+.nav-links a:hover{color:var(--dark)}
+.nav-cta{display:inline-flex;align-items:center;gap:6px;background:var(--dark);color:#fff;text-decoration:none;font-size:14px;font-weight:700;padding:9px 16px;border-radius:999px;white-space:nowrap}
+.hero{padding:72px 0 44px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;right:-160px;top:-220px;width:580px;height:580px;border-radius:50%;background:rgba(0,179,134,.14)}
+.hero:after{content:"";position:absolute;left:-180px;bottom:-260px;width:460px;height:460px;border-radius:50%;background:rgba(242,107,58,.08)}
+.hero-inner{position:relative;display:grid;grid-template-columns:1.35fr .65fr;gap:42px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;background:var(--green);color:#fff;font-size:13px;font-weight:700;padding:7px 14px;border-radius:999px;letter-spacing:.02em}
+h1{font-family:"Noto Serif SC","Noto Serif CJK SC","Songti SC",serif;font-size:clamp(44px,6vw,78px);line-height:1.13;margin:22px 0 18px;letter-spacing:-.01em}
+h1 .accent{color:var(--orange)}
+.hero-sub{font-size:clamp(17px,2vw,22px);color:var(--dark);margin:0 0 28px;font-weight:500}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-weight:800;font-size:16px;padding:14px 24px;border-radius:14px;transition:transform .15s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--green);color:#fff;box-shadow:0 12px 24px rgba(0,179,134,.22)}
+.btn-ghost{background:#fff;color:var(--dark);border:1px solid var(--line)}
+.hero-note{font-size:13px;color:var(--muted);margin-top:14px}
+.hero-card{background:#fff;border-radius:26px;padding:28px;box-shadow:0 24px 50px rgba(18,35,30,.10);border:1px solid rgba(231,226,214,.9);position:relative}
+.hero-card .num{font-size:56px;line-height:1;color:var(--orange);font-family:"Noto Serif SC","Noto Serif CJK SC",serif;font-weight:900;margin-bottom:8px}
+.hero-card p{margin:0;color:var(--muted);font-size:15px}
+.hero-card hr{border:0;border-top:1px solid var(--line);margin:20px 0}
+.hero-card strong{display:block;color:var(--ink);font-size:17px;margin-bottom:4px}
+section.block{padding:54px 0}
+.eyebrow{color:var(--green);font-weight:800;font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin:0 0 10px}
+h2{font-family:"Noto Serif SC","Noto Serif CJK SC","Songti SC",serif;font-size:clamp(30px,4vw,46px);line-height:1.25;margin:0 0 14px}
+.lead{color:var(--muted);font-size:17px;max-width:760px;margin:0 0 30px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.step{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px}
+.step .k{width:40px;height:40px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-weight:800;margin-bottom:16px}
+.step:nth-child(2) .k{background:var(--orange)}
+.step:nth-child(3) .k{background:var(--dark)}
+.step h3{font-size:22px;margin:0 0 8px}
+.step p{margin:0;color:var(--muted);font-size:15px}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+.diagram{background:#fff;border:1px solid var(--line);border-radius:24px;padding:18px;box-shadow:0 16px 36px rgba(18,35,30,.06)}
+.diagram img{display:block;width:100%;height:auto;border-radius:12px}
+.list{background:#fff;border:1px solid var(--line);border-radius:24px;padding:26px}
+.list h3{font-size:22px;margin:0 0 12px}
+.list ul{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+.list li{padding-left:28px;position:relative;color:var(--muted)}
+.list li:before{content:"✓";position:absolute;left:0;top:0;color:var(--green);font-weight:900}
+.prompts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.prompt{background:var(--dark);color:#fff;border-radius:20px;padding:22px;font-size:15px;line-height:1.6}
+.prompt span{display:block;color:var(--green);font-size:12px;font-weight:800;letter-spacing:.08em;margin-bottom:8px}
+.faq{display:grid;gap:12px;max-width:860px}
+details{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 22px}
+summary{cursor:pointer;font-weight:800;font-size:17px}
+details p{color:var(--muted);margin:10px 0 0}
+.boundary{background:var(--dark);color:#fff;border-radius:28px;padding:34px;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.boundary h2{color:#fff;margin-bottom:10px}
+.boundary p{color:#cfe6df;margin:0;font-size:15px}
+.boundary .call{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:22px}
+.boundary .call strong{display:block;font-size:20px;margin-bottom:6px}
+.boundary .btn-primary{margin-top:16px;box-shadow:none}
+footer{padding:34px 0 46px;color:var(--muted);font-size:13px}
+footer a{color:var(--muted)}
+@media(max-width:860px){
+.hero-inner,.two-col,.boundary{grid-template-columns:1fr}
+.steps,.prompts{grid-template-columns:1fr}
+.nav-links{display:none}
+.hero{padding-top:46px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><span class="brand-mark">算</span>装修预算估算师</a>
+    <nav class="nav-links" aria-label="页内导航">
+      <a href="#how">怎么用</a>
+      <a href="#structure">三块拆解</a>
+      <a href="#prompts">示例提问</a>
+      <a href="#faq">使用边界</a>
+    </nav>
+    <a class="nav-cta" href="https://www.workbuddy.cn/share/asset?shareCode=mt44g3G5EU2fg2MXarIvOS&sig=DYuIfipuYC7cd9yi" target="_blank" rel="noopener">在 WorkBuddy 打开 →</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="pill">WorkBuddy 专家 · 免费公开 · v0.5.0</span>
+        <h1>装修预算，<br>别再<span class="accent">拍脑袋</span>。</h1>
+        <p class="hero-sub">先问清需求，再拆三块算总价，<br>给你一张能逐项核对的预算表。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://www.workbuddy.cn/share/asset?shareCode=mt44g3G5EU2fg2MXarIvOS&sig=DYuIfipuYC7cd9yi" target="_blank" rel="noopener">在 WorkBuddy 打开</a>
+          <a class="btn btn-ghost" href="#how">先看怎么用</a>
+        </div>
+        <p class="hero-note">不用注册新平台：在 WorkBuddy 里搜「装修预算估算师」也能找到。</p>
+      </div>
+      <aside class="hero-card" aria-label="工具亮点">
+        <div class="num">3</div>
+        <p>轮问题，把面积、户型、层高、房屋状态和地面材料先问清楚。</p>
+        <hr>
+        <strong>主材 · 定制 · 人工 + 辅料</strong>
+        <p>把预算拆成三块，不只用一句“多少钱一平”回答。</p>
+        <hr>
+        <strong>可逐项核对的预算表</strong>
+        <p>拿去对比装修公司报价，看看有没有漏项。</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="block" id="how">
+    <div class="wrap">
+      <p class="eyebrow">HOW IT WORKS</p>
+      <h2>装修预算别只问总价，先问清楚再算</h2>
+      <p class="lead">同样 90 平，毛坯还是旧改、卧室铺木地板还是瓷砖、做不做全屋定制，预算结构都不一样。先把需求说清楚，后面的报价才有的比。</p>
+      <div class="steps">
+        <article class="step">
+          <div class="k">1</div>
+          <h3>三轮问清需求</h3>
+          <p>面积、户型、层高；毛坯/旧改、改造范围；地面材料、卧室铺什么。</p>
+        </article>
+        <article class="step">
+          <div class="k">2</div>
+          <h3>三块拆解预算</h3>
+          <p>把总价拆成主材、定制、人工 + 辅料，每块都能单独核对。</p>
+        </article>
+        <article class="step">
+          <div class="k">3</div>
+          <h3>生成预算表</h3>
+          <p>给出项目和说明，方便拿去对照装修公司的报价单查漏项。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="structure">
+    <div class="wrap two-col">
+      <div class="diagram">
+        <img src="assets/budget-structure.svg" alt="装修预算三块拆解：主材、定制、人工加辅料" width="1200" height="800" loading="lazy">
+      </div>
+      <div class="list">
+        <h3>它适合谁</h3>
+        <ul>
+          <li>准备装修，想先做前期预算摸底的业主；</li>
+          <li>手里已有装修公司报价单，想按项目核对有没有漏项的人；</li>
+          <li>需要先帮客户把需求问清的设计师、工长和装修工作室。</li>
+        </ul>
+        <hr style="border:0;border-top:1px solid var(--line);margin:22px 0">
+        <h3>它会往下问这些信息</h3>
+        <ul>
+          <li>城市、面积、户型、层高；</li>
+          <li>毛坯、旧改，还是局部改造；</li>
+          <li>地面材料、卧室铺瓷砖还是木地板；</li>
+          <li>大致风格、材料档次和改造范围。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="prompts">
+    <div class="wrap">
+      <p class="eyebrow">TRY IT</p>
+      <h2>不知道怎么开口？直接抄这三句</h2>
+      <p class="lead">打开专家后，可以直接用类似下面的说法开始。你也可以把自家的情况一次说清楚。</p>
+      <div class="prompts">
+        <div class="prompt"><span>示例 01</span>“我想算装修预算，先帮我确认一下需要准备什么”</div>
+        <div class="prompt"><span>示例 02</span>“成都90平三室两厅两卫，层高2.8米，毛坯，想算装修预算”</div>
+        <div class="prompt"><span>示例 03</span>“成都90平三室两厅两卫，层高2.8米，卧室铺木地板，想算装修预算”</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="faq">
+    <div class="wrap">
+      <p class="eyebrow">FAQ</p>
+      <h2>先把使用边界说清楚</h2>
+      <div class="faq">
+        <details open>
+          <summary>它是本地装修公司的正式报价吗？</summary>
+          <p>不是。它更适合装修前做预算摸底、列全项目和核对报价有没有漏项。最终价格要结合当地材料、人工、现场测量和实际工程量，以本地商家的正式报价和合同为准。</p>
+        </details>
+        <details>
+          <summary>为什么不能直接报一个“多少钱一平”？</summary>
+          <p>装修预算受城市、面积、户型、层高、毛坯/旧改、材料档次、施工范围和地面材料影响。先问清这些，再按三块拆开，比只给一个笼统总价更有参考价值。</p>
+        </details>
+        <details>
+          <summary>在 WorkBuddy 里怎么找到它？</summary>
+          <p>在 WorkBuddy 中搜索专家名「装修预算估算师」，或打开本页的 WorkBuddy 分享链接。当前公开版本为 v0.5.0，免费公开。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="boundary">
+        <div>
+          <h2>装修前，先把项目算全</h2>
+          <p>少一点“拍脑袋”，多一点逐项核对。把面积、户型、层高、房屋状态和地面材料说清楚，再让预算按三块拆开。</p>
+        </div>
+        <div class="call">
+          <strong>装修预算估算师</strong>
+          <p>WorkBuddy 免费公开专家 · v0.5.0</p>
+          <a class="btn btn-primary" href="https://www.workbuddy.cn/share/asset?shareCode=mt44g3G5EU2fg2MXarIvOS&sig=DYuIfipuYC7cd9yi" target="_blank" rel="noopener">在 WorkBuddy 打开 →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>装修预算估算师 · 公开工具说明页｜不收集个人信息，不提供装修交易或施工服务。预算结果仅作前期摸底参考，最终以本地实际报价为准。</p>
+    <p><a href="https://github.com/xiefei1983/zhuangxiu-yusuan-shi">GitHub 介绍页</a> · 开发者：谢国飞（xieguofei）</p>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"装修预算估算师是什么？","acceptedAnswer":{"@type":"Answer","text":"WorkBuddy 免费公开专家，三轮问清房屋和装修需求，按主材、定制、人工加辅料三块拆解，生成可逐项核对的预算表。"}},
+    {"@type":"Question","name":"它给出的是正式装修报价吗？","acceptedAnswer":{"@type":"Answer","text":"不是。它适合装修前做预算摸底和核对报价有无漏项，最终价格以本地商家现场测量、实际工程量和正式合同为准。"}},
+    {"@type":"Question","name":"在 WorkBuddy 里怎么找到？","acceptedAnswer":{"@type":"Answer","text":"在 WorkBuddy 搜索专家名「装修预算估算师」，或打开页面中的 WorkBuddy 分享链接。"}}
+  ]
+}
+</script>
+</body>
+</html>
